@@ -1,7 +1,7 @@
 # Table of contents
 
 * [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
-* [Reference]
+* [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security)
 * [Task 1]
 * [Task 2]
 * [Task 3]
