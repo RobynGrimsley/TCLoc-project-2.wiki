@@ -1,4 +1,4 @@
-# Navigating this wiki
+# Table of contents
 
 * [Concept]
 * [Reference]
