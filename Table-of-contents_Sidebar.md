@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Concept]
+* [Encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
 * [Reference]
 * [Task 1]
 * [Task 2]
