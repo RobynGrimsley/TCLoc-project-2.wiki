@@ -6,15 +6,15 @@ Welcome to the TCLoc-project-2 wiki!
 | Page | Type | Description |
 --- | --- | ---
 | [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption) | Concept | Brief explanation of encryption and what Proton encrypts |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
-| 7 | |
-| 8 | |
-| 9 | |
-| 10 | |
+| [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security) | Reference | Brief overview of Proton Mail security |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
 
 ------------
 ### Related information
