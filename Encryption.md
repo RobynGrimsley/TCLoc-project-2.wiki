@@ -1,9 +1,5 @@
-## On this page
-* [What is encryption?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-is-encryption)
-* [What data is encrypted by Proton?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-data-is-encrypted-by-proton)
-  * [End-to-end encryption (E2E)]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#end-to-end-encryption-e2e)
-  * [Zero-access encryption]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#zero-access-encryption)
-  * [Password-protected emails]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#password-protected-emails)
+### On this page
+| [What is encryption?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-is-encryption) | [What data is encrypted by Proton?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#end-to-end-encryption-e2e) | [Zero-access encryption]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#zero-access-encryption) | [Password-protected emails]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#password-protected-emails) |
 
 # What is encryption?
 
