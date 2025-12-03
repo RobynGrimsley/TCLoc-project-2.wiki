@@ -1,16 +1,24 @@
 ### On this page
-| [What is encryption?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-is-encryption) | [What data is encrypted by Proton?]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#end-to-end-encryption-e2e) | [Zero-access encryption]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#zero-access-encryption) | [Password-protected emails]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#password-protected-emails) |
+| [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption/_edit#what-is-encryption) | [What data is encrypted by Proton?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_edit#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_new#end-to-end-encryption-e2e) | [Zero-access encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_edit#zero-access-encryption) | [Password-protected emails](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/_edit#password-protected-emails) |
 
-# What is encryption?
+
+# Summary
+
+On this page, you will find a brief explanation of what encryption is and the types of encryption Proton Mail uses to keep your messages secure.
+
+# Detailed overview
+
+
+## What is encryption?
 
 Encryption is a process of converting messages or information in such a way that only authorized parties can read it. Using complex algorithms, a message is transformed into an illegible string of characters. The only way to transform the message into its original format is to use a unique encryption key.
 
-# What data is encrypted by Proton?
+## What data is encrypted by Proton?
 
-## End-to-end encryption (E2E)
+### End-to-end encryption (E2E)
 When you send an email to other Proton Mail users or when you receive a message from another Proton Mail user, the message body and the attachments are fully and automatically encrypted at every step. This is called [end-to-end encryption](https://proton.me/support/what-is-encryption).
 
-## Zero-access encryption
+### Zero-access encryption
 All the messages and attachments you receive in your Proton Mail mailbox are also stored with [zero-access encryption](https://proton.me/blog/zero-access-encryption), including messages from other email providers. Only you have the key to access your messages and files on our secure servers. That means your data isn't accessible to anyone else — not even us.
 
 <details>
@@ -23,7 +31,7 @@ All the messages and attachments you receive in your Proton Mail mailbox are als
 </details>
 
 
-## Password-protected emails
+### Password-protected emails
 You can also send end-to-end encrypted messages to people on other email providers using [Password-protected Emails](https://proton.me/support/password-protected-emails). Otherwise, they will be protected with TLS encryption if the non-Proton Mail server supports it.
 
 <details>
@@ -38,6 +46,10 @@ This takes them to a secure Proton Mail mailbox where they can read your message
 [How to send Password-protected Emails in Proton Mail](https://proton.me/support/password-protected-emails)
 
 </details>
+
+# Example
+
+[TBA]
 
 ---------------
 ## Related information
