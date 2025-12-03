@@ -5,7 +5,7 @@ Welcome to the TCLoc-project-2 wiki!
 
 | Page | Type | Description |
 --- | --- | ---
-| [Encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption) | Concept | Brief explanation of encryption and what Proton encrypts |
+| [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption) | Concept | Brief explanation of encryption and what Proton encrypts |
 | 2 | |
 | 3 | |
 | 4 | |
@@ -16,4 +16,6 @@ Welcome to the TCLoc-project-2 wiki!
 | 9 | |
 | 10 | |
 
-Read more about
+------------
+### Related information
+* [Proton mail support](https://proton.me/support/mail) 
