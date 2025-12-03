@@ -38,6 +38,7 @@ This takes them to a secure Proton Mail mailbox where they can read your message
 [How to send Password-protected Emails in Proton Mail](https://proton.me/support/password-protected-emails)
 
 </details>
+
 ---------------
 ## Related information
 * [Security]
