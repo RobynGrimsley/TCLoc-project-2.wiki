@@ -1,5 +1,7 @@
+_Category: security | email_
+
 ### On this page
-| [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-is-encryption) | [What data is encrypted by Proton?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#end-to-end-encryption-e2e) | [Zero-access encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#zero-access-encryption) | [Password-protected emails](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#password-protected-emails) |
+| [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-is-encryption) | [What data is encrypted by Proton?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#end-to-end-encryption-e2ee) | [Zero-access encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#zero-access-encryption) | [Password-protected emails](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#password-protected-emails) |
 
 
 
@@ -7,17 +9,25 @@
 
 On this page, you will find a brief explanation of what encryption is and the types of encryption Proton Mail uses to keep your messages secure.
 
-# Detailed overview
 
-
-## What is encryption?
+# What is encryption?
 
 Encryption is a process of converting messages or information in such a way that only authorized parties can read it. Using complex algorithms, a message is transformed into an illegible string of characters. The only way to transform the message into its original format is to use a unique encryption key.
 
 ## What data is encrypted by Proton?
 
-### End-to-end encryption (E2E)
-When you send an email to other Proton Mail users or when you receive a message from another Proton Mail user, the message body and the attachments are fully and automatically encrypted at every step. This is called [end-to-end encryption](https://proton.me/support/what-is-encryption).
+### End-to-end encryption (E2EE)
+When you send an email to other Proton Mail users or when you receive a message from another Proton Mail user, the message body and the attachments are fully and automatically encrypted at every step. This is called [end-to-end encryption  (E2EE)](https://proton.me/support/what-is-encryption), and only you and the intended recipient can read emails sent in this way.
+
+<img width="680" height="300" alt="E2EE" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/E2E_encryption.png" />
+
+The **blue lock** icon indicates that the message is end-to-end encrypted.
+
+If the correct private key needed to decrypt the message is not present, you will see a **Decryption error**. This happens when you have [reset your password](https://proton.me/support/reset-password/).
+
+<img width="680" height="400" alt="Decryption error" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/Decrypt_error.png" />
+
+If you find or remember your old password after a password reset, you can reactivate your old encryption keys to [restore messages in your mailbox](https://proton.me/support/recover-encrypted-messages-files/).
 
 ### Zero-access encryption
 All the messages and attachments you receive in your Proton Mail mailbox are also stored with [zero-access encryption](https://proton.me/blog/zero-access-encryption), including messages from other email providers. Only you have the key to access your messages and files on our secure servers. That means your data isn't accessible to anyone else — not even us.
@@ -44,18 +54,14 @@ With Password-protected Emails, the person you’re writing to receives an email
 
 This takes them to a secure Proton Mail mailbox where they can read your message and respond using end-to-end encryption. You don’t need a Proton Mail account to access this inbox.
 
-[How to send Password-protected Emails in Proton Mail](https://proton.me/support/password-protected-emails)
-
 </details>
 
-# Example
+[How to send Password-protected Emails in Proton Mail](https://proton.me/support/password-protected-emails)
 
-[TBA]
-
----------------
-## Related information
-* [Security]
-* [What is encryption?](https://proton.me/support/what-is-encryption)
+----------------
+### Related information
+* [Why choose Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F)
+* [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security)
 * [End-to-end encryption](https://proton.me/support/what-is-encryption)
 * [Zero-access encryption](https://proton.me/blog/zero-access-encryption)
 * [Password-protected emails](https://proton.me/support/password-protected-emails)
