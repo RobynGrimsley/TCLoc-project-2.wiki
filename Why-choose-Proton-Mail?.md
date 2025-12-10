@@ -1,8 +1,7 @@
 _Category: email_
 
 ### On this page
-| [We are transparent]() | [We are open source and audited]() | [We are competent]() | [We are vetted by trusted third parties]() | [We have a proven track record]() |
-
+| [What we stand for]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#what-we-stand-for) | [How do we achieve this?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#how-do-we-achieve-this) | [Why trust us?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#why-trust-us) | [We are transparent](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#1-we-are-transparent) | [We are open source and audited](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#2-we-are-open-source-and-audited) | [We are competent](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#3-we-are-competent) | [We are vetted by trusted third parties](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#4-we-are-vetted-by-trusted-third-parties) | [We have a proven track record](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F#5-we-have-a-proven-track-record) |
 # Summary
 Proton Mail is a free and secure encrypted email service that offers end-to-end encryption and zero-access encryption. It protects you from email trackers that tell senders and advertisers what you read and click on and prevents companies from monitoring you.
 
