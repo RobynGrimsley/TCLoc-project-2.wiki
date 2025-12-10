@@ -1,5 +1,10 @@
-## On this page
+_Category: email | asecurity_
+
+### On this page
 | [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#how-secure-is-proton-mail) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#related-information) |  
+
+# Summary
+On this page, you will find a brief overview of the types of security Proton Mail offers users.
 
 # How secure is Proton Mail?
 The security of our users is one of our top priorities. Here's how we make Proton Mail secure:
@@ -14,7 +19,8 @@ The security of our users is one of our top priorities. Here's how we make Proto
 
 ----------
 ### Related information
-* [What is encryption?](https://proton.me/support/what-is-encryption) 
+* [Why choose Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F)
+* [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
 * [End-to-end encryption](https://proton.me/support/what-is-encryption)
 * [Zero-access encryption](https://proton.me/blog/zero-access-encryption) 
 * [Password-protected emails](https://proton.me/support/password-protected-emails) 
