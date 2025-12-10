@@ -1,4 +1,4 @@
-_Category: security | email_
+_Category: email | security_
 
 ### On this page
 | [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#how-secure-is-proton-mail) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#related-information) |  
