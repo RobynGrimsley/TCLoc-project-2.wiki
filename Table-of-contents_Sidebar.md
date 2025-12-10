@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Why choose Proton Mail?]
+* [Why choose Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F)
   * [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
   * [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security)
 * [Proton Plans Explained]
