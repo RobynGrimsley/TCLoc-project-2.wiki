@@ -5,7 +5,7 @@ Welcome to the TCLoc-project-2 wiki!
 
 | Page | Type | Description |
 --- | --- | ---
-| [Why choose Proton Mail?] | Reference | |
+| [Why choose Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F) | Reference | Brief overview of Proton Mail |
 | [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption) | Concept | Brief explanation of encryption and what Proton encrypts |
 | [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security) | Reference | Brief overview of Proton Mail security |
 | [Proton Plans Explained] | Reference | Brief overview of Proton plans |
