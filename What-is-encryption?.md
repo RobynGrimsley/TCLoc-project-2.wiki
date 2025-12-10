@@ -1,14 +1,13 @@
 _Category: security | email_
 
 ### On this page
-| [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-is-encryption) | [What data is encrypted by Proton?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#what-data-is-encrypted-by-proton) | [End-to-end encryption (E2E)](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#end-to-end-encryption-e2ee) | [Zero-access encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#zero-access-encryption) | [Password-protected emails](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption#password-protected-emails) |
+| [What is encryption?]() | [What data is encrypted by Proton?]() | [End-to-end encryption (E2E)]() | [Zero-access encryption]() | [Password-protected emails]() |
 
 
 
 # Summary
 
-On this page, you will find a brief explanation of what encryption is and the types of encryption Proton Mail uses to keep your messages secure.
-
+On this page, you will find a brief explanation of encryption and the types of encryption Proton Mail uses to keep your messages secure.
 
 # What is encryption?
 
