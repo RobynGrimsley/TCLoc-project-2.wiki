@@ -1,7 +1,7 @@
 _Category: email | security_
 
 ### On this page
-| [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#how-secure-is-proton-mail) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#related-information) |  
+| [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/How-secure-is-Proton-Mail%3F#how-secure-is-proton-mail) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Concept/_edit#related-information) |  
 
 # Summary
 On this page, you will find a brief overview of the types of security Proton Mail offers users.
