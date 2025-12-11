@@ -2,7 +2,8 @@ _Category: email | Easy Switch_
 
 
 ### On this page
-| [Launch Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#launch-easy-switch) | [Choose what to import from your old account](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#choose-what-to-import-from-your-old-account) | [Gmail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#gmail) || [Yahoo Mail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#yahoo-mail) || [Outlook](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#outlook) || [Other email providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#other-providers) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#related-information) |
+
+| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch/_edit#prerequisites) | [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch/_edit#steps) || [Launch Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#launch-easy-switch) || [Choose what to import from your old account](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#choose-what-to-import-from-your-old-account) ||| [Gmail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#gmail) ||| [Yahoo Mail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#yahoo-mail) ||| [Outlook](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#outlook) ||| [Other email providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#other-providers) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch#related-information) |
 
 
 # Summary
@@ -131,13 +132,13 @@ This allows Proton Mail to access your data so that we can import it into your P
 
 </details>
 
-
-# Result
-
-TBA
+------------------
+#### Next
+* [Customising your import ‐ Gmail ](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail)
+* [Customising your import - Other providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers)
 
 -------------------
 ### Related information
-* [Review and customize your import]
-* [Troubleshooting Easy Switch]()
+* [Troubleshooting Easy Switch](https://proton.me/support/troubleshooting-easy-switch/)
 * [Importing contacts with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch)
+* [Importing calendars with Easy Switch and ICS files](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files)
