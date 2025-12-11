@@ -2,7 +2,10 @@ _Category: email | Easy Switch_
 
 ### On this page
 
-| [Review and customise your import] | [Labels] || [Customise your email import] || [Change import interval] || [Choose folders to import] | [Related information]
+| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/#prerequisites)
+| [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#steps)
+| [Review and customise your import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#review-and-customise-your-import)
+|| [Labels](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#labels) || [Customise your email import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#customise-your-email-import) || [Change import interval]() || [Choose folders to import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#choose-folders-to-import) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#related-information) |
 
 # Summary
 After completing the steps outlined in [Migrating to Proton with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch), you will be able to decide what to import from your external email account using Easy Switch, including folders, time range and labels.
@@ -107,4 +110,14 @@ Sometimes, you may need to customise your import options to address issues Easy 
 Once you have customized your import, click `Save`.
 
 --------------
+#### Previous
+* [Migrating to Proton with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch)
+
+#### Next
+* [Importing contacts with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch)
+* [Importing calendars with Easy Switch and ICS files](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files)
+
+--------------
 ### Related information
+* [Customising your import - Other providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers)
+* [Troubleshooting Easy Switch](https://proton.me/support/troubleshooting-easy-switch/)
