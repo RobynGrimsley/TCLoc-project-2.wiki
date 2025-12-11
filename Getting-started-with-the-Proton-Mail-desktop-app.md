@@ -70,5 +70,6 @@ Open the app and go to the menu bar → Proton Mail → Proton Mail Uninstall. T
 -----------
 
 ### Related information
-* []
-* []
+* [Migrating to Proton with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch)
+  * [Customising your import - Gmail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail)
+  * [Customising your import - Other providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers)
