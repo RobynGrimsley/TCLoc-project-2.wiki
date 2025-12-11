@@ -2,7 +2,7 @@ _Categories: calendars | Easy Switch_
 
 ### On this page
 
-| [Importing your Google calendar] | [Using Easy Switch on the web] || [Using the Proton Calendar for Android app] | [Importing calendars from other providers] | [Using a local ICS file] |
+| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#prerequisites) | [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#steps) || [Importing your Google calendar](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files/_edit#importing-your-google-calendar) ||| [Using Easy Switch on the web](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#using-easy-switch-on-the-web) ||| [Using the Proton Calendar for Android app](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#using-the-proton-calendar-for-android-app) || [Importing calendars from other providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#importing-calendars-from-other-providers) ||| [Using a local ICS file](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#using-a-local-ics-file) | [Result](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#result) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-calendars-with-Easy-Switch-and-ICS-files#related-information)
 
 # Summary
 This page explains how to import events from an external calendar such as Google or Outlook to Proton Mail using Easy Switch or a local ICS file.
@@ -94,5 +94,5 @@ Proton Calendar will let you know when it has finished importing the events. Cli
 ### Related information
 * [Migrating to Proton with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch)
   * [Customising your import - Gmail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail)
-  * [Customising your import - Other providers]
+  * [Customising your import - Other providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Other-providers)
 * [Importing contacts with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch)
