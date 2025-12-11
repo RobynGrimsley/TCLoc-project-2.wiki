@@ -79,5 +79,6 @@ Proton Mail has been under the glare of public scrutiny from the very beginning,
 
 ------------
 ### Related information
-* [What is encryption](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
+* [What is encryption?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Encryption)
 * [How secure is Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Security)
+* [Proton Plans Explained](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained)
