@@ -2,10 +2,7 @@ _Category: email | Easy Switch_
 
 ### On this page
 
-| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/#prerequisites)
-| [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#steps)
-| [Review and customise your import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#review-and-customise-your-import)
-|| [Labels](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#labels) || [Customise your email import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#customise-your-email-import) || [Change import interval]() || [Choose folders to import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#choose-folders-to-import) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#related-information) |
+| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/#prerequisites) | [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#steps) || [Review and customise your import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#review-and-customise-your-import) ||| [Labels](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail#labels) ||| [Customise your email import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#customise-your-email-import) ||| [Change the import interval]() ||| [Choose which folders to import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#choose-folders-to-import) || [Start your import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#start-your-import) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-import-%E2%80%90-Gmail/_edit#related-information) |
 
 # Summary
 After completing the steps outlined in [Migrating to Proton with Easy Switch](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch), you will be able to decide what to import from your external email account using Easy Switch, including folders, time range and labels.
@@ -83,7 +80,7 @@ You can change the default email import settings.
 
   By default, Easy Switch will import emails and associate them with your [default Proton Mail address](https://proton.me/support/update-default-sending-address-on-web). You can change this to a different Proton Mail address. 
 
-### Change import interval
+### Change the import interval
 
 The Import interval setting allows you to change the time range of your import. You can choose between: 
 * Import all messages since account creation
@@ -96,7 +93,7 @@ Your import will always start with the most recent email messages.
 > **Example:**
 > If you migrate your custom domain, you can [configure](https://proton.me/support/custom-domain) your custom domain on your Proton Mail account, create a custom domain address, and select this address before initiating the import.
 
-### Choose folders to import
+### Choose which folders to import
 In the Manage folders/labels section, click `Show folders/labels` to choose the folders you want to import into your Proton Mail account and edit their names. 
 
 For Gmail, Easy Switch will automatically create labels inside Proton Mail.
@@ -108,6 +105,17 @@ Sometimes, you may need to customise your import options to address issues Easy 
 * You are trying to import more than 2,000 folders 
 
 Once you have customized your import, click `Save`.
+
+## Start your import
+
+Once you are happy with the import settings (either the default settings or your customized settings), click Start import. 
+
+This will launch two import processes - one for your emails and one for your contacts - and you will see an **Import in progress** notification. 
+
+<img width="480" height="360" alt="Import in progress notification" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/Import-in-progress.png" /> 
+
+The import process can take days to complete if you have used your old email service for a long time. However, it is handled entirely by our servers, so no additional input is required from you.
+
 
 --------------
 #### Previous
