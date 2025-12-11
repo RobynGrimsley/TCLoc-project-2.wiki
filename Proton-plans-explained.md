@@ -1,22 +1,28 @@
-_Category: _
+_Category: email | products_
 
 ### On this page
 
-| [Proton Free] | [Proton Mail Plus] | [Proton Unlimited] | [Proton Duo] | [Proton Family] | [Proton Visionary] |
+| [Proton Free]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-free) | [Proton Mail Plus]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-mail-plus) | [Proton Unlimited]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-unlimited) | [Proton Duo]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-duo) | [Proton Family]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-family) | [Proton Visionary]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Proton-plans-explained#proton-visionary) |
 
 
 # Summary
 
-Whether you’re an occasional user concerned about privacy or a busy professional demanding the highest levels of security and reliability, [Proton](https://proton.me/) has a plan for you.
+We offer a variety of plans to cater for the needs of all our users. Whether you’re an occasional user concerned about privacy or a busy professional demanding the highest levels of security and reliability, [Proton](https://proton.me/) has a plan for you.
 
-[Proton Free](https://proton.me/support/proton-plans#proton-free)<br>
-[Proton Mail Plus](https://proton.me/support/proton-plans#proton-mail-plus)<br>
-[Proton Unlimited](https://proton.me/support/proton-plans#proton-unlimited)<br>
-[Proton Duo](https://proton.me/support/proton-plans#proton-duo)<br>
-[Proton Family](https://proton.me/support/proton-plans#proton-family)<br>
-[Proton Visionary](https://proton.me/support/proton-plans#proton-visionary)<br>
+## What we offer
+We created Proton Mail to make encrypted email easily accessible to everyone around the world. We know that some of the people who need our service the most will not be able to pay. That's why we offer Proton Mail Free — our free email plan that offers the same level of security and ease of use as our paid plans.
+
+If you'd like more storage, unlimited folders, labels, and custom filters, custom email domains and more, our paid plans offer advanced features while also be supporting our drive to make online privacy and security accessible to everyone.
+
+Unlike many internet companies that depend on invading your privacy to sell ads, Proton is funded by revenue from paid plans. Because we rely on you for funding, and because you rely on Proton to protect your data, we’re always incentivized to keep your data secure and private.
+
+If you are on a paid plan, your subscription pays for the development of new features and services, as well as the cost of running Proton. By upgrading to a paid plan, not only will you get access to advanced features, you’ll support our mission to provide citizens around the world with an internet where privacy is the default.
 
 See the tables below for full details of each plan.
+
+# Proton Free and Proton Mail Plus
+
+Our two entry-level plans offer access to free versions of all of our products, with Proton Mail Plus offering access to advanced mail and calendar features.
 
 ## Proton Free 
 
@@ -42,11 +48,6 @@ Our free plan comes with access to all our free products using the same Proton A
 | Lumo | <ul><li>- [x] Limited usage</li><li>- [x] Basic chat history</li> |
 
 
-Unlike many internet companies that depend on invading your privacy to sell ads, Proton is funded by revenue from paid plans. Because we rely on you for funding, and because you rely on Proton to protect your data, we’re always incentivized to keep your data secure and private.
-
-Your subscription pays for the development of new features and services, as well as the cost of running Proton. By upgrading to a paid plan, not only will you get access to advanced features, you’ll support our mission to provide citizens around the world with an internet where privacy is the default.
-
-
 </details>
 
 
@@ -54,7 +55,7 @@ Your subscription pays for the development of new features and services, as well
 
 _Pricing: €4.99/month or €47.88/year (€3.99/month) | Users: 1_
 
-Proton Mail Plus is a paid plan that gives you access to advanced mail and calendar features for your everyday communications.
+Proton Mail Plus is a paid plan that gives you access to advanced mail and calendar features for your everyday communications, as well as access to free versions of our other products.
 
 <details> 
 
@@ -74,20 +75,24 @@ Proton Mail Plus is a paid plan that gives you access to advanced mail and calen
 
 </details>
 
+# Proton Unlimited, Proton Duo, Proton Family and Proton Visionary
+
+Our higher-tier paid plans all give you access to the premium versions of many of our services: 
+
+* [Proton Mail](https://proton.me/mail)
+* [Proton Calendar](https://proton.me/calendar)
+* [Proton Drive](https://proton.me/drive)
+* [Proton Pass](https://proton.me/pass)
+* [Proton VPN](https://protonvpn.com/)
+* [Proton Wallet](https://proton.me/wallet)
+
+The additional features and limits are determined by your specific plan.
 
 ## Proton Unlimited
 
 _Pricing: €12.99/month or €119.88/year (€9.99/month) | Users: 1_
 
-Proton Unlimited is our great value bundle that gives you access to the Plus versions of many of our services: 
-* [Proton Mail](https://proton.me/mail)
-* [Proton Calendar](https://proton.me/calendar)
-* [Proton Drive](https://proton.me/drive)
-* [Proton Pass](https://proton.me/pass)
-* [Proton VPN(new window)](https://protonvpn.com/)
-* [Proton Wallet](https://proton.me/wallet). 
-
-You can also enjoy access to the free version of [Proton Lumo(new window)](https://lumo.proton.me/), your private AI assistant.
+Proton Unlimited is our great value bundle that gives you access to the premium versions of many of our services, as well as access to the free version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant.
 
 <details> 
 
@@ -112,16 +117,9 @@ You can also enjoy access to the free version of [Proton Lumo(new window)](https
 
 _Pricing: €19.99/month or €179.88/year (€14.99/month) | Users: 2_
 
-Proton Duo is the perfect way to introduce a family member or partner to Proton. It lets you protect them by giving them access to all Proton services and premium features. Up to two family members share 2 TB of storage space, and everyone gets access to many of our premium services and features:
-* [Proton Mail](https://proton.me/mail)
-* [Proton Calendar](https://proton.me/calendar)
-* [Proton Drive](https://proton.me/drive)
-* [Proton Pass](https://proton.me/pass)
-* [Proton VPN(new window)](https://protonvpn.com/)
-* [Proton Wallet](https://proton.me/wallet)
+Proton Duo is the perfect way to introduce a family member or partner to Proton. It gives up to two members access to many Proton premium services and features, sharing 2 TB of storage space.
 
-
-Also includes the free version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant.
+It also includes access to the free version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant.
 
 <details> 
 
@@ -149,15 +147,10 @@ Also includes the free version of [Proton Lumo](https://lumo.proton.me/), your p
 
 _Pricing: €29.99/month or €287.88/year (€23.99/month) | Users: 6_
 
-The Proton Family plan lets you protect your loved ones by giving them access to all Proton services and premium features. Up to six family members share 3 TB of storage space, and everyone gets access to all our premium services and features:
-* [Proton Mail](https://proton.me/mail)
-* [Proton Calendar](https://proton.me/calendar)
-* [Proton Drive](https://proton.me/drive)
-* [Proton Pass](https://proton.me/pass)
-* [Proton VPN(new window)](https://protonvpn.com/)
-* [Proton Wallet](https://proton.me/wallet)
+The Proton Family plan lets you protect your loved ones by giving up to six family members access to many Proton premium services and features, sharing 3 TB of storage space.
 
-Also includes the free version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant.
+It also includes access to the free version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant.
+
 
 <details> 
 
@@ -183,17 +176,12 @@ Also includes the free version of [Proton Lumo](https://lumo.proton.me/), your p
 
 _Pricing: €39.99/month or €359.88/year (€29.99/month) | Users: 6_
 
-Proton Visionary is our exclusive plan for early supporters. It gets its name from a group of crowdfunding [contributors who donated significant funds(new window)](https://www.indiegogo.com/projects/protonmail#/) in 2014 to make Proton Mail possible in the first place.
-With Visionary, you get access to all our premium services and features at their highest limits:
-* [Proton Mail](https://proton.me/mail)
-* [Proton Calendar](https://proton.me/calendar)
-* [Proton Drive](https://proton.me/drive)
-* [Proton Pass](https://proton.me/pass)
-* [Proton VPN(new window)](https://protonvpn.com/)
-* [Proton Wallet](https://proton.me/wallet)
-* [Proton Lumo](https://lumo.proton.me/)
+Proton Visionary is our exclusive plan for early supporters. It gets its name from a group of crowdfunding [contributors who donated significant funds](https://www.indiegogo.com/projects/protonmail#/) in 2014 to make Proton Mail possible in the first place.
 
-You’ll also receive the paid versions of all new privacy services we release in the future at no extra cost, along with early access to all future features and products.
+
+With Visionary, you get access to all our premium services and features at their highest limits, including the paid version of [Proton Lumo](https://lumo.proton.me/), your private AI assistant. 
+
+You will also receive the paid versions of all new privacy services we release in the future at no extra cost, along with early access to all future features and products.
 
 
 <details> 
@@ -216,5 +204,7 @@ You’ll also receive the paid versions of all new privacy services we release i
 
 -------------------
 ### Related information
-* []
-* []
+* [Why choose Proton Mail?](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Why-choose-Proton-Mail%3F)
+* [What is encryption? ](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/What-is-encryption%3F)
+* [How secure is Proton Mail? ](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/How-secure-is-Proton-Mail%3F)
+Proton plans explained
