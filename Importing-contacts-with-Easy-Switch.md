@@ -1,4 +1,4 @@
-_Category: contacts_
+_Category: contacts | Easy Switch_
 
 ### On this page
 | [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch#prerequisites) | [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch#steps) | [For all email providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch#for-all-email-providers) | [For Gmail](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch#for-gmail) | [For other email providers](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Importing-contacts-with-Easy-Switch#for-other-email-providers) | [Related information]()
