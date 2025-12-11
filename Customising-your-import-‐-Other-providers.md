@@ -1,10 +1,8 @@
-Customising your import ‐ Other providers
-
 _Category: email | Easy Switch_
 
 ### On this page
 
-| [Review and customise your import] | [Labels] || [Customise your email import] || [Change import interval] || [Choose folders to import] | [Related information]
+| [Prerequisites](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#prerequisites) | [Steps](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#steps) ||[Review and customise your import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#review-and-customise-your-import) ||| [Folders](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#folders) ||| [Customise your email import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#customize-your-email-import) ||| [Change import interval](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#change-import-interval) ||| [Choose folders to import](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#choose-which-folders-to-import) | [Related information](https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Customising-your-input-%E2%80%90-Other-providers#related-information) |
 
 # Summary
 After completing the steps outlined in [Migrating to Proton with Easy Switch]( https://github.com/RobynGrimsley/TCLoc-project-2/wiki/Migrating-to-Proton-Mail-with-Easy-Switch), you will be able to decide what to import from your external email account using Easy Switch, including folders, time range and labels.
@@ -17,7 +15,7 @@ Complete steps in [Migrating to Proton with Easy Switch]( https://github.com/Rob
 
 ## Review and customise your import
 
-Easy Switch will display a summary of the files it expects to import. It also gives you an opportunity to customise which files you import and how they are labelled.
+When you start the import process, Easy Switch will display a summary of the files it expects to import. It also gives you an opportunity to customise which files you import and how they are labelled.
 
 This summary includes:
 * **Folders found** – the number of folders found in your external email account, including default system folders such as **Inbox**, **Archive**, **Sent**, and **Drafts**
@@ -43,18 +41,20 @@ When you import messages from non-Gmail email services, the custom folders from 
 
 <summary>Figure: Folder hierarchy</summary>
 
-<img width="760" height="360" alt="Folder hierarchy" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/folders-mapping.png" /> 
+<img width="760" height="300" alt="Folder hierarchy" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/folders-mapping.png" /> 
 
 
 </details>
 
-Customize your email import
+### Customize your email import
 You can change the default email import settings by clicking `Customize` under Email. This will take you to the Customize import screen for email.
 
 <img width="680" height="300" alt="Customize your mail import" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/Customize-mail-import-other.png" /> 
 
 
 Click `Edit label` to change the label that is applied to all imported messages, making it even easier to find your old data.
+
+### Change the import interval
 
 The Import interval setting allows you to change the time range of your import. You can choose between: 
 •	Import all messages since account creation
@@ -64,29 +64,28 @@ The Import interval setting allows you to change the time range of your import. 
 
 Your import will always start with the most recent email messages. 
 
-1. Click Import to email address to change which of your Proton Mail email addresses to import your old emails to. By default, Easy Switch will import emails and associate them with your [default Proton Mail address](https://proton.me/support/update-default-sending-address-on-web). You can change this to a different Proton Mail address. 
+Click `Import to email address` to change which of your Proton Mail email addresses to import your old emails to. By default, Easy Switch will import emails and associate them with your [default Proton Mail address](https://proton.me/support/update-default-sending-address-on-web). You can change this to a different Proton Mail address. 
 
 > Example, if you [migrate](https://proton.me/support/account/migrate) your custom domain, you can [configure](https://proton.me/support/custom-domain) your custom domain on your Proton Mail account, create a custom domain address, and select this address before initiating the import.
 
-2. In the Manage folders/labels section, click `Show folders/labels` to choose the folders you want to import into your Proton Mail account and edit their names. 
+### Choose which folders to import
+In the Manage folders/labels section, click `Show folders/labels` to choose the folders you want to import into your Proton Mail account and edit their names. 
 
 > [!NOTE]
 > In some cases, Easy Switch may require you to customize your import options to address issues it has discovered. These issues include:
 > * Folders in your old account have names that exceed 100 characters, including spaces. We recommend using short folder names to ensure they are properly displayed on your screen
 > * You are trying to import more than 2,000 folders 
 
-Once you have customized your import, click Save.
+Once you have customized your import, click `Save`.
 
 ## Start your import
 Once you are happy with the import settings (either the default settings or your customized settings), click Start import. 
 
-If you are importing files from Google, this will launch multiple import processes (one for your emails and one for your contacts), while if you are importing files from another email provider, it will only launch a single import (for your emails).
-
-You will be shown an Import in progress notification. 
+This will launch a single import for your emails, and you will see an **Import in progress** notification. 
 
 <img width="480" height="360" alt="Import in progress notification" src="https://github.com/RobynGrimsley/TCLoc-project-2/blob/main/Import-in-progress.png" /> 
 
-<br>
+<br> <br>
 The import process can take days to complete if you have used your old email service for a long time. However, it is handled entirely by our servers, so no additional input is required from you.
 
 --------------
